@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#101827" />
+  <meta name="description" content="Pixelbound: The Lost Kingdom — a tiny retro platform adventure." />
+  <title>PIXELBOUND: The Lost Kingdom</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Pixelbound home"><span class="brand-mark">P</span><span>PIXEL<span class="brand-light">BOUND</span></span></a>
+      <div class="top-actions">
+        <span class="pixel-tag">8-BIT ADVENTURE</span>
+        <button id="soundBtn" class="icon-btn" aria-label="Toggle sound" title="Toggle sound">♫ <span>ON</span></button>
+      </div>
+    </header>
+
+    <section class="game-wrap">
+      <div class="game-heading">
+        <div><p class="eyebrow">THE LOST KINGDOM</p><h1>One little hero.<br><em>One big adventure.</em></h1></div>
+        <p class="intro">Leap across forgotten lands, collect the lost stars<br class="desktop-only"> and bring light back to the kingdom.</p>
+      </div>
+
+      <div class="game-frame">
+        <div class="hud">
+          <div class="hud-group">
+            <div class="hud-item"><span class="hud-icon">♥</span><span id="lives">3</span></div>
+            <div class="hud-item"><span class="hud-icon coin-icon">●</span><span id="coins">0</span></div>
+            <div class="hud-item"><span class="hud-icon star-icon">✦</span><span id="stars">0/3</span></div>
+          </div>
+          <div class="level-label" id="levelLabel">WORLD 1-1 <span>•</span> GREENWIND MEADOW</div>
+          <div class="hud-group right">
+            <div class="hud-item score">SCORE <strong id="score">000000</strong></div>
+            <button class="mini-btn" id="pauseBtn" aria-label="Pause">Ⅱ</button>
+          </div>
+        </div>
+        <div class="canvas-holder">
+          <canvas id="game" width="960" height="540" aria-label="Pixelbound platform game"></canvas>
+          <div class="overlay" id="overlay">
+            <div class="panel">
+              <div class="panel-kicker" id="panelKicker">A PIXEL ADVENTURE AWAITS</div>
+              <div class="pixel-logo">PIXEL<span>BOUND</span></div>
+              <h2 id="panelTitle">THE LOST KINGDOM</h2>
+              <p id="panelText">The kingdom's three star shards have vanished.<br>Find them, brave the wilds, and reach the old gate.</p>
+              <button id="mainBtn" class="primary-btn">START ADVENTURE <span>▶</span></button>
+              <div class="best-line">BEST SCORE <strong id="bestScore">000000</strong></div>
+            </div>
+          </div>
+          <div class="toast" id="toast"></div>
+        </div>
+        <div class="game-footer">
+          <div class="controls-copy"><span>← →</span> MOVE <i></i> <span>SPACE / ↑</span> JUMP <i></i> <span>ESC</span> PAUSE</div>
+          <div class="progress"><span id="progressFill"></span></div>
+          <div class="world-progress" id="worldProgress">0% COMPLETE</div>
+        </div>
+      </div>
+
+      <div class="below-grid">
+        <article class="tip-card"><div class="tip-icon">✦</div><div><strong>THE STAR SHARDS</strong><p>Three ancient shards are hidden throughout the meadow. Find them all!</p></div></article>
+        <article class="tip-card"><div class="tip-icon">⌁</div><div><strong>WATCH YOUR STEP</strong><p>Slimes patrol the platforms. Jump on them to bounce them away.</p></div></article>
+        <article class="tip-card"><div class="tip-icon">⚑</div><div><strong>FIND THE WAY HOME</strong><p>Reach the glowing gate at the end of the path to finish the level.</p></div></article>
+      </div>
+      <div class="mobile-controls" aria-label="Touch controls">
+        <div class="move-controls"><button data-key="left" aria-label="Move left">◀</button><button data-key="right" aria-label="Move right">▶</button></div>
+        <button class="jump-control" data-key="jump" aria-label="Jump">A <small>JUMP</small></button>
+      </div>
+    </section>
+    <footer class="site-footer"><span>© 2025 PIXELBOUND STUDIOS</span><span>MADE OF PIXELS &amp; POSSIBILITY <b>♥</b></span></footer>
+  </main>
+  <script src="/game.js"></script>
+</body>
+</html>
