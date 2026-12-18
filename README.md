@@ -1,6 +1,10 @@
-# 🎮 PIXELBOUND: The Lost Kingdom
+# 🎮 Pixelbound: The Lost Kingdom
 
-> A retro pixel-art platformer adventure. Explore the forgotten kingdom, collect magical star shards, defeat enemies, and find your way to the lost gate!
+**Play the game online:** [🚀 PLAY NOW](https://pixelbound-lost-kingdom.vercel.app/)
+
+A retro pixel-art 2D platformer adventure. Explore forgotten lands, collect star shards, defeat enemies, and save the Lost Kingdom!
+
+
 
 ![Game](https://img.shields.io/badge/Game-2D%20Platformer-8ef0c2)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-yellow)
